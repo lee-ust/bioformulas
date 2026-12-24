@@ -1,0 +1,16 @@
+.venv/
+.tmp/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+pytest-of-*/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+build/
+dist/
+*.pdf
+!docs/*.pdf
+!examples/*.pdf
